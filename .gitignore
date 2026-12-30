@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+datadocai_history.db
+.streamlit/secrets.toml
